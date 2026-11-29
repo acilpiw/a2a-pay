@@ -1,0 +1,19 @@
+{
+  "name": "track2-hsp-payments",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "demo": "node scripts/demo.mjs",
+    "probe-live": "node scripts/probe-hsp-live.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "dotenv": "^18.0.10",
+    "ethers": "^6.17.0"
+  },
+  "type": "module"
+}

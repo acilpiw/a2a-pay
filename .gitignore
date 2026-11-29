@@ -1,0 +1,7 @@
+node_modules/
+wallets/*.key
+.env
+contracts/out/
+contracts/cache/
+.DS_Store
+*.log
