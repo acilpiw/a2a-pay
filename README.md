@@ -32,6 +32,12 @@ The settlement is then recorded in an on-chain registry anyone can verify.
 | Receipt | [`receipts/demo-flow_ebcac2ecc761e3bb.json`](receipts/demo-flow_ebcac2ecc761e3bb.json) |
 | Payee balance after | 1,000,000 mUSDC (verified via `cast call balanceOf`) |
 | Payer balance after | 99,000,000 mUSDC (100 minted − 1 paid) |
+| Second run (2026-11-29) | payment [0x22afefb363a82b1102fa14a9d32b3aa7f03f67de6b4cb037334026ff9d2fb104](https://sepolia.etherscan.io/tx/0x22afefb363a82b1102fa14a9d32b3aa7f03f67de6b4cb037334026ff9d2fb104), settlement [0xbdc1414b00b91cad05e76689c572ed12c469e88f7379c1b501b1f5a93fac9b2e](https://sepolia.etherscan.io/tx/0xbdc1414b00b91cad05e76689c572ed12c469e88f7379c1b501b1f5a93fac9b2e), receipt [`receipts/demo-flow_718b410dfe761c4f.json`](receipts/demo-flow_718b410dfe761c4f.json) |
+
+**Demo video:** [`demo.mp4`](demo.mp4) (28 s, terminal recording of the
+second run above) — also at
+https://muse.ai/files/1453565234501650/2249510722634219/jj41ot54ibmqifgztd9kf85a/a2a-pay-demo.mp4
+(link expires 2026-12-01; the copy in this repo is permanent).
 
 ## Deployed contracts (Ethereum Sepolia — accepted for testing by the hackathon's own faucet guide)
 
